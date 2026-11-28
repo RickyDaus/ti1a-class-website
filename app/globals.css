@@ -2405,3 +2405,893 @@ p {
     font-size: 0.85rem;
   }
 }
+
+/* =========================================
+   PHASE 05 — BOYS' SPACE
+========================================= */
+
+/* HERO */
+
+.boys-hero {
+  position: relative;
+  overflow: hidden;
+  padding-top: 35px;
+  padding-bottom: 85px;
+  background: #e8e9ed;
+}
+
+.boys-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 35px;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.boys-back-link:hover {
+  color: #465a78;
+}
+
+.boys-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 50px;
+  min-height: 460px;
+}
+
+.boys-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.boys-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  margin-bottom: 26px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #465a78;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.boys-hero-title {
+  margin: 0;
+  color: var(--color-text);
+  font-family: var(--font-display);
+  font-size: clamp(3.8rem, 7vw, 6.4rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.boys-hero-title span {
+  color: #526b8d;
+  font-style: italic;
+}
+
+.boys-hero-description {
+  max-width: 470px;
+  margin: 27px 0 30px;
+  color: var(--color-muted);
+  font-size: 0.98rem;
+  line-height: 1.85;
+}
+
+.boys-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.boys-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.boys-text-link:hover {
+  color: #526b8d;
+}
+
+.boys-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 38px;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+
+.boys-note-line {
+  width: 32px;
+  height: 1px;
+  background: #8291a7;
+}
+
+
+/* HERO ART */
+
+.boys-hero-art {
+  position: relative;
+  min-height: 440px;
+}
+
+.boys-art-background {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 335px;
+  height: 335px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  transform: translate(-50%, -50%);
+}
+
+.boys-art-main {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  width: 290px;
+  padding: 12px;
+  background: #fff;
+  box-shadow: 0 25px 65px rgba(32, 42, 57, 0.15);
+  transform: translate(-50%, -50%) rotate(-5deg);
+}
+
+.boys-art-main-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 285px;
+  overflow: hidden;
+  padding: 25px;
+  background: linear-gradient(145deg, #26364d, #526b8d 65%, #9ba7b8);
+  color: #fff;
+}
+
+.boys-art-label {
+  position: absolute;
+  top: 17px;
+  left: 18px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+}
+
+.boys-art-symbol {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  color: rgba(255, 255, 255, 0.2);
+  font-family: var(--font-display);
+  font-size: 5rem;
+}
+
+.boys-art-main-text {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 3.4rem;
+  font-weight: 400;
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+}
+
+.boys-art-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 4px 5px;
+  color: var(--color-muted);
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.boys-art-small {
+  position: absolute;
+  right: 0;
+  bottom: 20px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 130px;
+  min-height: 135px;
+  background: #d5dce5;
+  color: #34445b;
+  box-shadow: 0 12px 25px rgba(32, 42, 57, 0.1);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.05;
+  transform: rotate(8deg);
+}
+
+.boys-art-sticker {
+  position: absolute;
+  z-index: 4;
+}
+
+.boys-sticker-one {
+  top: 35px;
+  right: 0;
+  padding: 12px 16px;
+  border-radius: 999px;
+  background: #fff;
+  color: #465a78;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  transform: rotate(7deg);
+  box-shadow: 0 8px 20px rgba(32, 42, 57, 0.08);
+}
+
+.boys-sticker-two {
+  top: 55px;
+  left: 10px;
+  color: #526b8d;
+  font-size: 3rem;
+}
+
+.boys-sticker-three {
+  bottom: 45px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #e9c49a;
+  color: #473a2e;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transform: rotate(-12deg);
+}
+
+
+/* INTRO */
+
+.boys-intro {
+  background: var(--color-background);
+}
+
+.boys-intro-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: start;
+  gap: 75px;
+}
+
+.boys-intro-heading .section-title span {
+  color: #526b8d;
+}
+
+.boys-intro-description {
+  margin: 0 0 30px;
+  color: var(--color-muted);
+  font-size: 0.98rem;
+  line-height: 1.9;
+}
+
+.boys-intro-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.boys-intro-item {
+  display: grid;
+  grid-template-columns: 28px 45px 1fr;
+  align-items: start;
+  gap: 14px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.boys-intro-number {
+  padding-top: 13px;
+  color: #8792a2;
+  font-size: 0.67rem;
+  font-weight: 600;
+}
+
+.boys-intro-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 14px;
+  background: #e8e9ed;
+  color: #465a78;
+}
+
+.boys-intro-item-content h3 {
+  margin: 2px 0 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.boys-intro-item-content p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.83rem;
+  line-height: 1.7;
+}
+
+
+/* HIGHLIGHTS */
+
+.boys-highlights {
+  background: #e8e9ed;
+}
+
+.boys-highlights .section-title span {
+  color: #526b8d;
+}
+
+.boys-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.boys-highlight-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 370px;
+  padding: 25px;
+  border-radius: var(--radius-xl);
+  background: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.boys-highlight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-soft);
+}
+
+.boys-highlight-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.boys-highlight-top > span {
+  color: var(--color-muted);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.boys-highlight-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e8e9ed;
+  color: #465a78;
+}
+
+.boys-highlight-visual {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 180px;
+  margin: 20px 0;
+  border-radius: 16px;
+  color: #34445b;
+}
+
+.boys-highlight-one .boys-highlight-visual {
+  background: #e9e2d6;
+}
+
+.boys-highlight-two .boys-highlight-visual {
+  background: #dce5e8;
+}
+
+.boys-highlight-three .boys-highlight-visual {
+  background: #dce0ed;
+}
+
+.boys-highlight-visual > span {
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.boys-highlight-info h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 400;
+}
+
+.boys-highlight-info p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+
+/* COLLECTIONS */
+
+.boys-collections {
+  background: var(--color-background);
+}
+
+.boys-collections-heading {
+  max-width: 650px;
+  margin-bottom: 45px;
+}
+
+.boys-collections-heading .section-title span {
+  color: #526b8d;
+}
+
+.boys-collections-heading > p {
+  max-width: 470px;
+  margin: 20px 0 0;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.boys-collections-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.boys-collection-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 270px;
+  padding: 28px;
+  border-radius: var(--radius-xl);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.boys-collection-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-soft);
+}
+
+.boys-collection-photo {
+  background: #e9e2d6;
+}
+
+.boys-collection-video {
+  background: #dce5e8;
+}
+
+.boys-collection-vlog {
+  background: #dce0ed;
+}
+
+.boys-collection-random {
+  background: #e9e0d5;
+}
+
+.boys-collection-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.boys-collection-top > span {
+  color: rgba(40, 37, 31, 0.65);
+  font-size: 0.67rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.boys-collection-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  transition: transform 0.2s ease;
+}
+
+.boys-collection-card:hover .boys-collection-arrow {
+  transform: rotate(45deg);
+}
+
+.boys-collection-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin-top: 27px;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.7);
+  color: #34445b;
+}
+
+.boys-collection-bottom {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.boys-collection-bottom h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.boys-collection-bottom p {
+  max-width: 370px;
+  margin: 0;
+  color: rgba(40, 37, 31, 0.7);
+  font-size: 0.85rem;
+  line-height: 1.75;
+}
+
+
+/* CLOSING */
+
+.boys-closing {
+  padding-top: 85px;
+  padding-bottom: 85px;
+  background: var(--color-background);
+}
+
+.boys-closing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  padding: 80px 30px;
+  border-radius: var(--radius-2xl);
+  background: #dce5e8;
+  text-align: center;
+}
+
+.boys-closing-card > .section-eyebrow {
+  color: #526b8d;
+}
+
+.boys-closing-card h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5.5vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+}
+
+.boys-closing-card > p {
+  max-width: 450px;
+  margin: 23px 0 30px;
+  color: var(--color-muted);
+  font-size: 0.93rem;
+  line-height: 1.8;
+}
+
+.boys-closing-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 30px;
+  color: #526b8d;
+  font-size: 0.78rem;
+}
+
+.boys-closing-decoration {
+  position: absolute;
+  pointer-events: none;
+}
+
+.boys-closing-left {
+  top: 35px;
+  left: 8%;
+  color: #8291a7;
+  font-size: 4rem;
+}
+
+.boys-closing-right {
+  right: 8%;
+  bottom: 25px;
+  color: rgba(70, 90, 120, 0.15);
+  font-family: var(--font-display);
+  font-size: 6rem;
+  font-weight: 700;
+}
+
+
+/* RESPONSIVE — TABLET */
+
+@media (max-width: 900px) {
+  .boys-hero-grid {
+    gap: 25px;
+  }
+
+  .boys-hero-title {
+    font-size: clamp(3.4rem, 7vw, 5.3rem);
+  }
+
+  .boys-art-main {
+    width: 255px;
+  }
+
+  .boys-art-main-visual {
+    min-height: 255px;
+  }
+
+  .boys-art-background {
+    width: 285px;
+    height: 285px;
+  }
+
+  .boys-highlight-card {
+    padding: 20px;
+  }
+
+  .boys-intro-layout {
+    gap: 40px;
+  }
+}
+
+
+/* RESPONSIVE — MOBILE */
+
+@media (max-width: 768px) {
+  .boys-hero {
+    padding-top: 25px;
+    padding-bottom: 55px;
+  }
+
+  .boys-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .boys-hero-content {
+    text-align: center;
+  }
+
+  .boys-eyebrow {
+    margin-bottom: 22px;
+  }
+
+  .boys-hero-title {
+    font-size: clamp(3.5rem, 13vw, 5.2rem);
+  }
+
+  .boys-hero-description {
+    margin-right: auto;
+    margin-left: auto;
+    font-size: 0.92rem;
+  }
+
+  .boys-hero-actions {
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .boys-hero-note {
+    justify-content: center;
+    margin-top: 25px;
+  }
+
+  .boys-hero-art {
+    width: 100%;
+    max-width: 420px;
+    min-height: 390px;
+    margin: 0 auto;
+  }
+
+  .boys-art-main {
+    width: 260px;
+    max-width: 72%;
+  }
+
+  .boys-art-main-visual {
+    min-height: 255px;
+  }
+
+  .boys-art-background {
+    width: 285px;
+    height: 285px;
+  }
+
+  .boys-art-small {
+    right: 3%;
+    bottom: 15px;
+    width: 115px;
+    min-height: 120px;
+  }
+
+  .boys-sticker-one {
+    top: 28px;
+    right: 3%;
+  }
+
+  .boys-sticker-two {
+    top: 45px;
+    left: 3%;
+  }
+
+  .boys-sticker-three {
+    bottom: 35px;
+    left: 2%;
+  }
+
+  .boys-intro-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .boys-intro-list {
+    gap: 16px;
+  }
+
+  .boys-highlights-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .boys-highlight-card {
+    min-height: 320px;
+    padding: 24px;
+  }
+
+  .boys-highlight-visual {
+    min-height: 160px;
+  }
+
+  .boys-collections-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .boys-collection-card {
+    min-height: 245px;
+    padding: 25px;
+  }
+
+  .boys-closing {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .boys-closing-card {
+    padding: 65px 22px;
+  }
+
+  .boys-closing-card h2 {
+    font-size: clamp(2.8rem, 10vw, 4.3rem);
+  }
+
+  .boys-closing-left {
+    top: 20px;
+    left: 4%;
+    font-size: 2.7rem;
+  }
+
+  .boys-closing-right {
+    right: 4%;
+    bottom: 15px;
+    font-size: 3.5rem;
+  }
+}
+
+
+/* RESPONSIVE — SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .boys-hero-title {
+    font-size: 3.25rem;
+  }
+
+  .boys-hero-description {
+    font-size: 0.87rem;
+  }
+
+  .boys-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .boys-hero-actions .button {
+    justify-content: center;
+  }
+
+  .boys-hero-art {
+    min-height: 340px;
+  }
+
+  .boys-art-main {
+    width: 225px;
+  }
+
+  .boys-art-main-visual {
+    min-height: 220px;
+  }
+
+  .boys-art-main-text {
+    font-size: 2.8rem;
+  }
+
+  .boys-art-background {
+    width: 245px;
+    height: 245px;
+  }
+
+  .boys-art-small {
+    width: 100px;
+    min-height: 100px;
+    font-size: 1rem;
+  }
+
+  .boys-sticker-one {
+    padding: 9px 12px;
+    font-size: 0.62rem;
+  }
+
+  .boys-sticker-three {
+    width: 55px;
+    height: 55px;
+  }
+
+  .boys-intro-heading .section-title,
+  .boys-collections-heading .section-title {
+    font-size: 2.7rem;
+  }
+
+  .boys-intro-item {
+    grid-template-columns: 23px 40px 1fr;
+    gap: 10px;
+  }
+
+  .boys-intro-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .boys-highlight-card {
+    min-height: 300px;
+  }
+
+  .boys-collection-bottom h3 {
+    font-size: 1.6rem;
+  }
+
+  .boys-closing-card {
+    padding: 60px 18px;
+  }
+
+  .boys-closing-card > p {
+    font-size: 0.85rem;
+  }
+}
