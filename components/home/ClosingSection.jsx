@@ -1,44 +1,33 @@
 import Link from "next/link";
+import { Code2, ArrowRight } from "lucide-react";
 import Container from "../ui/Container";
-import { ArrowUpRight, Heart } from "lucide-react";
 
 export default function ClosingSection() {
   return (
-    <section className="closing-section">
+    <section className="py-6 pb-10">
       <Container>
-        <div className="closing-card">
-          <div className="closing-decoration closing-decoration-one">
-            ✳
+        <div className="w-full bg-ink text-surface-card border-[1.5px] border-ink rounded-lg p-5 md:p-6 shadow-[3px_3px_0px_#5B6170] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 shrink-0 bg-surface-card text-ink border-[1.5px] border-ink rounded flex items-center justify-center">
+              <Code2 size={22} strokeWidth={1.75} />
+            </div>
+            <div>
+              <span className="font-mono text-[10px] uppercase tracking-wider text-surface-card/75 font-bold block mb-0.5">
+                [ KONTRIBUTOR TI 1A ]
+              </span>
+              <h3 className="font-display text-lg md:text-xl font-bold text-surface-card leading-tight">
+                Website ini dibuat bareng-bareng.
+              </h3>
+            </div>
           </div>
 
-          <div className="closing-decoration closing-decoration-two">
-            ♡
-          </div>
-
-          <span className="section-eyebrow closing-eyebrow">
-            Before you go
-          </span>
-
-          <h2>
-            Every moment
-            <br />
-            has a story.
-          </h2>
-
-          <p>
-            And this is where ours lives.
-            Come back whenever you want to remember.
-          </p>
-
-          <Link href="/archive" className="button button-primary button-lg">
-            Explore the archive
-            <ArrowUpRight size={18} />
+          <Link
+            href="/credits"
+            className="inline-flex items-center justify-center gap-2 min-h-[44px] px-4 bg-surface-card text-ink border-[1.5px] border-ink rounded-lg text-sm font-bold hover:bg-marker-highlight transition-colors shrink-0"
+          >
+            <span>Lihat siapa saja</span>
+            <ArrowRight size={17} />
           </Link>
-
-          <div className="closing-bottom-note">
-            <Heart size={14} fill="currentColor" />
-            <span>TI 1A, with love.</span>
-          </div>
         </div>
       </Container>
     </section>
