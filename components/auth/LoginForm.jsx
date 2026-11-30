@@ -40,9 +40,8 @@ export default function LoginForm({ initialError = "" }) {
       });
 
       if (error || !data?.user) {
-        setErrorMsg("Email atau password salah.");
-        setLoading(false);
-        return;
+  setError(error?.message || "User tidak ditemukan.");
+  return;
       }
 
       const { data: isAdmin, error: adminErr } = await supabase.rpc("is_admin");
