@@ -58,7 +58,7 @@ export default function Footer() {
             Proyek kelas TI 1A. Bukan situs resmi kampus.
           </p>
           <p className="font-mono text-[11px] opacity-75 uppercase">
-            Teknik Informatika · Angkatan 2024
+            Teknik Informatika · Angkatan 2026
           </p>
         </div>
       </Container>
