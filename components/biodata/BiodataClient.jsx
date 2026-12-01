@@ -14,7 +14,7 @@ import {
   ArrowLeft,
 } from "lucide-react";
 import Container from "../ui/Container";
-import { students } from "../../data/students";
+import { students as fallbackStudents } from "../../data/students";
 import { classInfo } from "../../data/classInfo";
 
 const filterOptions = [
@@ -27,7 +27,8 @@ const filterOptions = [
   "AI & Data",
 ];
 
-export default function BiodataClient() {
+export default function BiodataClient({ students: studentsProp }) {
+  const students = studentsProp && studentsProp.length > 0 ? studentsProp : fallbackStudents;
   const [searchQuery, setSearchQuery] = useState("");
   const [activeFilter, setActiveFilter] = useState("Semua");
   const [selectedStudent, setSelectedStudent] = useState(null);
@@ -56,7 +57,7 @@ export default function BiodataClient() {
     }
 
     return list;
-  }, [searchQuery, activeFilter]);
+  }, [students, searchQuery, activeFilter]);
 
   useEffect(() => {
     function onKeyDown(e) {
