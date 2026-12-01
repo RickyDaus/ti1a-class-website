@@ -79,7 +79,7 @@ export default function HeroSection({ homeSlots = {} }) {
                 <span>Cek Biodata Formal Kelas (Dosen)</span>
               </Link>
               <span>·</span>
-              <span>BATCH #2024 · UHAMKA</span>
+              <span>BATCH #2026 · UHAMKA</span>
             </div>
           </div>
 
@@ -142,7 +142,7 @@ export default function HeroSection({ homeSlots = {} }) {
               </div>
               <div className="mt-2.5 flex items-center justify-between px-1">
                 <span className="font-mono text-[10px] uppercase px-1.5 py-0.5 bg-marker-highlight border-[1.5px] border-ink rounded font-bold">
-                  ARSIP 2024
+                  ARSIP 2026
                 </span>
                 <span className="font-mono text-[10px] text-ink font-bold truncate max-w-[110px]">
                   {slot2.caption || "TI 1A UHAMKA"}
