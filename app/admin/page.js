@@ -1,6 +1,13 @@
 import { Suspense } from "react";
 import Link from "next/link";
-import { Images, Users, Archive, AlertTriangle, ArrowRight } from "lucide-react";
+import {
+  Images,
+  Users,
+  GraduationCap,
+  Archive,
+  AlertTriangle,
+  ArrowRight,
+} from "lucide-react";
 import { createClient } from "../../lib/supabase/server";
 
 export const metadata = {
@@ -17,6 +24,7 @@ async function AdminSummaryContent() {
     boysRes,
     archiveRes,
     pendingProfilesRes,
+    studentsRes,
   ] = await Promise.all([
     supabase.from("gallery_photos").select("id", { count: "exact", head: true }),
     supabase
@@ -32,6 +40,7 @@ async function AdminSummaryContent() {
       .from("profiles")
       .select("id", { count: "exact", head: true })
       .or("published.eq.false,consent.eq.false"),
+    supabase.from("students").select("id", { count: "exact", head: true }),
   ]);
 
   const stats = [
@@ -55,6 +64,13 @@ async function AdminSummaryContent() {
       href: "/admin/profiles",
       Icon: Users,
       note: "Player Card & Funfact Boys",
+    },
+    {
+      label: "Biodata Mahasiswa",
+      value: studentsRes.count ?? 0,
+      href: "/admin/biodata",
+      Icon: GraduationCap,
+      note: "Biodata formal kelas",
     },
     {
       label: "Item Archive",
