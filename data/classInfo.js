@@ -3,7 +3,7 @@ export const classInfo = {
   program: "Teknik Informatika",
   faculty: "Fakultas Teknologi Industri dan Informatika",
   university: "UHAMKA",
-  semester: "Semester 1 · Ganjil 2024/2025",
+  semester: "Semester 1 · Ganjil 2026/2027",
   totalStudentsLabel: "32 Mahasiswa (Contoh)",
   practicumGroupsLabel: "6 Kelompok Praktikum",
   coordinatorPlaceholder: "Ketua Tingkat TI 1A (Placeholder)",
