@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import Link from "next/link";
-import { Images, Users, Archive, AlertTriangle, ArrowRight } from "lucide-react";
+import { Images, Users, Archive, AlertTriangle, ArrowRight, GraduationCap } from "lucide-react";
 import { createClient } from "../../lib/supabase/server";
 
 export const metadata = {
@@ -16,6 +16,7 @@ async function AdminSummaryContent() {
     girlsRes,
     boysRes,
     archiveRes,
+    biodataRes,
     pendingProfilesRes,
   ] = await Promise.all([
     supabase.from("gallery_photos").select("id", { count: "exact", head: true }),
@@ -28,6 +29,7 @@ async function AdminSummaryContent() {
       .select("id", { count: "exact", head: true })
       .eq("space", "boys"),
     supabase.from("archive_items").select("id", { count: "exact", head: true }),
+    supabase.from("biodata_students").select("id", { count: "exact", head: true }),
     supabase
       .from("profiles")
       .select("id", { count: "exact", head: true })
@@ -41,6 +43,13 @@ async function AdminSummaryContent() {
       href: "/admin/gallery",
       Icon: Images,
       note: "Kelola & upload foto kelas",
+    },
+    {
+      label: "Biodata Mahasiswa",
+      value: biodataRes.count ?? 0,
+      href: "/admin/biodata",
+      Icon: GraduationCap,
+      note: "NIM & link website pribadi",
     },
     {
       label: "Profil Girls",

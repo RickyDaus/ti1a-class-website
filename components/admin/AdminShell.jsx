@@ -10,6 +10,7 @@ import {
   Archive,
   Award,
   MessageSquare,
+  GraduationCap,
   LogOut,
   ExternalLink,
 } from "lucide-react";
@@ -20,6 +21,7 @@ const adminNavItems = [
   { label: "Ringkasan", href: "/admin", Icon: LayoutDashboard, exact: true },
   { label: "Gallery", href: "/admin/gallery", Icon: Images },
   { label: "Beranda", href: "/admin/home", Icon: Home },
+  { label: "Biodata", href: "/admin/biodata", Icon: GraduationCap },
   { label: "Tell Me", href: "/admin/profiles", Icon: Users },
   { label: "Archive", href: "/admin/archive", Icon: Archive },
   { label: "Credits", href: "/admin/credits", Icon: Award },

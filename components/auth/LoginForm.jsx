@@ -1,13 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { Lock, LogIn, AlertCircle, ArrowLeft } from "lucide-react";
 import { createClient } from "../../lib/supabase/client";
 
 export default function LoginForm({ initialError = "" }) {
-  const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [errorMsg, setErrorMsg] = useState(
@@ -40,7 +38,14 @@ export default function LoginForm({ initialError = "" }) {
       });
 
       if (error || !data?.user) {
-        setErrorMsg("Email atau password salah.");
+        const msg = error?.message || "";
+        if (msg.toLowerCase().includes("invalid login credentials")) {
+          setErrorMsg("Email atau password salah.");
+        } else if (msg) {
+          setErrorMsg(`Gagal login: ${msg}`);
+        } else {
+          setErrorMsg("Email atau password salah.");
+        }
         setLoading(false);
         return;
       }
@@ -49,16 +54,21 @@ export default function LoginForm({ initialError = "" }) {
 
       if (adminErr || !isAdmin) {
         await supabase.auth.signOut();
-        setErrorMsg("Akun ini tidak punya akses admin.");
+        setErrorMsg(
+          adminErr
+            ? `Gagal verifikasi admin: ${adminErr.message}`
+            : "Akun ini tidak punya akses admin."
+        );
         setLoading(false);
         return;
       }
 
-      router.push("/admin");
-      router.refresh();
-    } catch {
+      // Gunakan navigasi penuh agar cookie sesi langsung terbaca oleh proxy.js & Server Components
+      window.location.assign(new URL("/admin", window.location.origin).href);
+    } catch (err) {
       setErrorMsg(
-        "Gagal terhubung ke layanan autentikasi. Pastikan konfigurasi Supabase di .env.local sudah diisi."
+        err?.message ||
+          "Gagal terhubung ke layanan autentikasi. Pastikan konfigurasi Supabase di .env.local sudah diisi."
       );
       setLoading(false);
     }
@@ -149,7 +159,7 @@ export default function LoginForm({ initialError = "" }) {
           type="button"
           onClick={handleSubmit}
           disabled={loading}
-          className="min-h-[48px] w-full rounded-lg bg-ink text-surface-card font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 border-[1.5px] border-ink shadow-[3px_3px_0px_#5B6170] hover:opacity-95 disabled:opacity-60 disabled:cursor-not-allowed"
+          className="min-h-[48px] w-full rounded-lg bg-ink text-surface-card font-mono text-xs font-bold uppercase tracking-wider inline-flex items-center justify-center gap-2 border-[1.5px] border-ink shadow-[3px_3px_0px_#5B6170] hover:opacity-95 disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
         >
           <LogIn size={16} />
           <span>{loading ? "Memeriksa akun..." : "Masuk sebagai Admin"}</span>
